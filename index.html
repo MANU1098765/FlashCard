@@ -1,20 +1,159 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FlashCard</title>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Flashcards de Mitos e Verdades</title>
 </head>
 <body>
-    <header>
-<h1>Confere aí</h1>
-<nav>
-    <a href="#">Início</a>
-</nav>
-    </header> <main>
+<header>
+</header>
 
-    </main> <footer>
+<main>
+</main>
 
-    </footer>
+<footer>
+</footer>
 </body>
-</html
+</html>
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Flashcards de Mitos e Verdades</title>
+</head>
+
+<body>
+<!--cabeçalho-->
+<header>
+<h1>Confere Aí</h1>
+<nav>
+<a href="#">Início</a>
+</nav>
+</header>
+<!--area principal-->
+<main>
+<h2>Descubra a verdade passando o mouse</h2>
+<section>
+<article>
+<div>
+<div>
+<!--noticia falsa-->
+<img
+
+src="https://upload.wikimedia.org/wikipedia/commons/5/56/00_2103_Pinguin_-
+_Petermann_Island_%28Antarktische_Halbinsel%29.jpg"
+alt="Pinguim" class="cartao-imagem">
+<p>Pinguins conseguem voar como pássaros!</p>
+</div>
+<div class="cartao-verso">
+<!--noticia verdadeira-->
+
+<img
+
+src="https://upload.wikimedia.org/wikipedia/commons/5/56/00_2103_Pinguin_-
+_Petermann_Island_%28Antarktische_Halbinsel%29.jpg"
+alt="Pinguim" class="cartao-imagem">
+<p>Pinguins não voam, mas são excelentes nadadores.</p>
+</div>
+</div>
+</article>
+</section>
+</main>
+<footer>
+<p>Projeto feito por [Seu Nome]</p>
+</footer>
+</body>
+
+</html>
+
+<!--Para indentar, Windows/ Linux: Pressione Shift + Alt + F-->
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Flashcards de Mitos e Verdades</title>
+<link rel="stylesheet" href="style.css"><!--chamar a folha de estilo css-->
+</head>
+
+<body>
+<!--cabeçalho-->
+<header class="cabecalho"><!--inserir a classe na div-->
+<h1>Confere Aí</h1>
+<nav>
+<a href="#">Início</a>
+</nav>
+</header>
+<!--area principal-->
+<main class="cartao"><!--inserir a classe na div-->
+<h2>Descubra a verdade passando o mouse</h2>
+<section>
+<article>
+<div class="cartao-interno"><!--inserir a classe na div-->
+<div class="cartao-frente"><!--inserir a classe na div-->
+<!--noticia falsa-->
+<img
+
+src="https://upload.wikimedia.org/wikipedia/commons/5/56/00_2103_Pinguin_-
+_Petermann_Island_%28Antarktische_Halbinsel%29.jpg"
+
+alt="Pinguim" class="cartao-imagem"><!--inserir a classe na img-->
+<p>Pinguins conseguem voar como pássaros!</p>
+</div>
+<div class="cartao-verso"><!--inserir a classe na div-->
+<!--noticia verdadeira-->
+<img
+
+src="https://upload.wikimedia.org/wikipedia/commons/5/56/00_2103_Pinguin_-
+_Petermann_Island_%28Antarktische_Halbinsel%29.jpg"
+
+alt="Pinguim" class="cartao-imagem"><!--inserir a classe na img-->
+<p>Pinguins não voam, mas são excelentes nadadores.</p>
+</div>
+</div>
+</article>
+</section>
+</main>
+<footer class="rodape"><!--inserir a classe na div-->
+<p>Projeto feito por [Seu Nome]</p>
+</footer>
+</body>
+
+</html>
+
+<!--Para indentar,Windows / Linux: Pressione Shift + Alt + F-->
+
+Style.css
+/*removendo estilizações padroes*/
+*{
+box-sizing: border-box;
+margin: 0;/*espaço ao redor dos elementos*/
+padding: 0;/*espaçamento interno dos elementos*/
+}
+
+.cabecalho {
+padding: 15px 25px;/*espaçamento*/
+}
+
+.cartao {
+width: 260px;/*largura*/
+height: 200px;/*altura*/
+}
+
+.cartao-imagem {
+width: 100%; /*faz a imagem ocupar 100% da largura do cartão */
+.cabecalho {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 15px 25px;
+body {
+display: flex;
+flex-direction: column;
+min-height: 100vh;
+main {
+flex: 1;
